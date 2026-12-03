@@ -62,7 +62,7 @@ export default function App() {
             <span
               lang="en"
               aria-hidden="true"
-              className="font-baloo motion-safe:animate-greeting-exit absolute inset-0 flex items-center justify-center motion-reduce:hidden"
+              className="font-cherry motion-safe:animate-greeting-exit absolute inset-0 flex items-center justify-center motion-reduce:hidden"
             >
               Hi
             </span>
