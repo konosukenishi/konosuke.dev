@@ -119,6 +119,24 @@ export default function App() {
             </ul>
           </TooltipProvider>
         </nav>
+
+        <div className="font-body text-muted-foreground space-y-4 text-center text-base leading-8">
+          <p>技術による問題解決が好きです。かわいいものも好き。</p>
+          <p>
+            12歳からプログラミングをしています。
+            現在は、日本で最も有名なMinecraftサーバー「
+            <a
+              href="https://www.azisaba.net"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-400"
+            >
+              アジ鯖
+            </a>
+            」で統括開発者をしながら、
+            生鮮食品の流通事業者向けに業務システムを開発・販売する企業で学生アルバイトとして働いています。
+          </p>
+        </div>
       </div>
     </main>
   );
