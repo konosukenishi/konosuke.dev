@@ -54,10 +54,10 @@ const contacts = [
 export default function App() {
   return (
     <main className="flex min-h-svh items-center justify-center p-6">
-      <div className="flex w-full max-w-lg flex-col items-center gap-6">
+      <div className="flex w-full max-w-md flex-col items-center gap-4">
         <Avatar src="/avatar.png" />
 
-        <h1 className="flex flex-col items-center gap-2 text-center">
+        <h1 className="flex flex-col items-center gap-1 text-center">
           <span className="text-2xl">西 晃ノ輔</span>
           <span
             lang="en"
@@ -69,7 +69,7 @@ export default function App() {
 
         <nav>
           <TooltipProvider>
-            <ul className="flex flex-wrap justify-center gap-2">
+            <ul className="flex flex-wrap justify-center gap-1">
               {contacts.map(({ label, color, href, icon: Icon }, index) => (
                 <li
                   key={href}
@@ -120,7 +120,7 @@ export default function App() {
           </TooltipProvider>
         </nav>
 
-        <div className="font-body text-muted-foreground space-y-4 text-center text-base leading-8">
+        <div className="font-body text-muted-foreground space-y-3 text-center text-base leading-7">
           <p>技術による問題解決が好きです。かわいいものも好き。</p>
           <p>
             12歳からプログラミングをしています。
