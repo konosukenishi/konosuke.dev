@@ -58,8 +58,11 @@ export default function App() {
         <Avatar src="/avatar.png" />
 
         <h1 className="flex flex-col items-center gap-2 text-center">
-          <span className="text-2xl font-semibold">西 晃ノ輔</span>
-          <span lang="en" className="text-muted-foreground text-sm font-normal">
+          <span className="text-2xl">西 晃ノ輔</span>
+          <span
+            lang="en"
+            className="text-muted-foreground font-baloo text-sm font-normal"
+          >
             Konosuke Nishi
           </span>
         </h1>
