@@ -21,6 +21,23 @@
       transform: scale(1.08);
     }
   }
+
+  --animate-contact-enter: contact-enter 560ms cubic-bezier(0.22, 1, 0.36, 1) both;
+
+  @keyframes contact-enter {
+    0% {
+      opacity: 0;
+      transform: translateY(-14px) scale(0.92);
+    }
+    25% {
+      opacity: 1;
+      transform: translateY(-14px) scale(1.06);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
 }
 
 @theme inline {
