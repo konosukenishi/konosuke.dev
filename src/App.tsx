@@ -51,7 +51,7 @@ const contacts = [
   icon: LucideIcon;
 }[];
 
-function App() {
+export default function App() {
   return (
     <main className="flex min-h-svh items-center justify-center p-6">
       <div className="flex w-full max-w-lg flex-col items-center gap-6">
@@ -120,5 +120,3 @@ function App() {
     </main>
   );
 }
-
-export default App;
