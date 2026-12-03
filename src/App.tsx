@@ -58,7 +58,18 @@ export default function App() {
         <Avatar src="/avatar.png" />
 
         <h1 className="flex flex-col items-center gap-1 text-center">
-          <span className="text-2xl">西 晃ノ輔</span>
+          <span className="relative block text-2xl">
+            <span
+              lang="en"
+              aria-hidden="true"
+              className="font-baloo motion-safe:animate-greeting-exit absolute inset-0 flex items-center justify-center motion-reduce:hidden"
+            >
+              Hi
+            </span>
+            <span lang="ja" className="motion-safe:animate-name-enter block">
+              西 晃ノ輔
+            </span>
+          </span>
           <span
             lang="en"
             className="text-muted-foreground font-baloo text-sm font-normal"
