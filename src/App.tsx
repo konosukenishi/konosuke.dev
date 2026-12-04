@@ -62,9 +62,11 @@ export default function App() {
             <span
               lang="en"
               aria-hidden="true"
-              className="font-cherry motion-safe:animate-greeting-exit absolute inset-0 flex items-center justify-center motion-reduce:hidden"
+              className="font-cherry motion-safe:animate-name-greeting-exit absolute inset-0 flex items-center justify-center motion-reduce:hidden"
             >
-              Hi
+              <span className="motion-safe:animate-name-greeting-bounce inline-block">
+                Hi
+              </span>
             </span>
             <span lang="ja" className="motion-safe:animate-name-enter block">
               西 晃ノ輔
