@@ -31,16 +31,6 @@ const GitHub = createBrandIcon({
 });
 
 /**
- * The Instagram logo is a trademark of Meta Platforms, Inc. or its affiliates.
- *
- * @see https://www.meta.com/brand/resources/instagram/instagram-brand/
- */
-const Instagram = createBrandIcon({
-  name: "Instagram",
-  href: "/brands/instagram.svg",
-});
-
-/**
  * The LinkedIn logo is a trademark of LinkedIn Corporation and its affiliates.
  *
  * @see https://brand.linkedin.com/in-logo
@@ -63,8 +53,6 @@ const Twitter = createBrandIcon({
 export {
   GitHub,
   GitHub as GitHubIcon,
-  Instagram,
-  Instagram as InstagramIcon,
   LinkedIn,
   LinkedIn as LinkedInIcon,
   Twitter,

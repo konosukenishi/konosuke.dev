@@ -1,7 +1,6 @@
 import Avatar from "@/components/Avatar.tsx";
 import {
   GitHubIcon,
-  InstagramIcon,
   LinkedInIcon,
   TwitterIcon,
 } from "@/components/ui/brand-icons.tsx";
@@ -32,12 +31,6 @@ const contacts = [
     color: "#63b5d5",
     href: "https://x.com/konosukenishi",
     icon: TwitterIcon,
-  },
-  {
-    label: "Instagram",
-    color: "#cd7b9f",
-    href: "https://www.instagram.com/konosukenishi",
-    icon: InstagramIcon,
   },
   {
     label: "Email",
