@@ -4,7 +4,6 @@ import {
   LinkedInIcon,
   TwitterIcon,
 } from "@/components/ui/brand-icons.tsx";
-import { ExternalLinkIcon, type LucideIcon, MailIcon } from "lucide-react";
 import { Button } from "@/components/ui/button.tsx";
 import {
   Tooltip,
@@ -12,6 +11,7 @@ import {
   TooltipProvider,
   TooltipTrigger,
 } from "@/components/ui/tooltip.tsx";
+import { ExternalLinkIcon, type LucideIcon, MailIcon } from "lucide-react";
 
 const contacts = [
   {
