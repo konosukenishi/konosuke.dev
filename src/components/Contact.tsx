@@ -18,7 +18,7 @@ export default function Contact({
       className={cn(
         "group relative grid size-11 place-items-center",
         "transition-colors duration-150 ease-out hover:duration-100",
-        "delay-120 any-contact-hovered:delay-0",
+        "any-contact-hovered:delay-0 delay-120",
         "any-contact-hovered:not-[&:hover]:text-muted-foreground",
         className,
       )}
