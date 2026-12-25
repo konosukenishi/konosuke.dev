@@ -4,8 +4,15 @@ import { defineConfig } from "vite";
 
 // https://vite.dev/config/
 export default defineConfig({
+  root: "./src",
+  appType: "mpa",
+  input: ["./src/index.html"],
   plugins: [react(), tailwindcss()],
   resolve: {
     tsconfigPaths: true,
+  },
+  build: {
+    outDir: "../dist",
+    emptyOutDir: true,
   },
 });
