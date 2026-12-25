@@ -1,4 +1,9 @@
-import { createLucideIcon, type LucideIcon } from "lucide-react";
+import {
+  createLucideIcon,
+  type LucideIcon,
+  type LucideProps,
+} from "lucide-react";
+import { forwardRef, useId } from "react";
 
 function createBrandIcon({
   name,
@@ -7,21 +12,33 @@ function createBrandIcon({
   name: string;
   href: string;
 }): LucideIcon {
-  return createLucideIcon({
-    name,
-    node: [
-      [
-        "rect",
-        {
-          width: 24,
-          height: 24,
-          fill: "currentColor",
-          stroke: "none",
-          style: { mask: `url("${href}") center / contain no-repeat` },
-        },
-      ],
-    ],
+  const Icon = createLucideIcon({ name, node: [] });
+
+  const BrandIcon = forwardRef<SVGSVGElement, LucideProps>((props, ref) => {
+    const maskId = useId();
+
+    return (
+      <Icon {...props} ref={ref}>
+        <defs>
+          <mask id={maskId} style={{ maskType: "alpha" }}>
+            <image href={href} width="24" height="24" />
+          </mask>
+        </defs>
+        <rect
+          width="24"
+          height="24"
+          fill="currentColor"
+          stroke="none"
+          mask={`url(#${maskId})`}
+        />
+        {props.children}
+      </Icon>
+    );
   });
+
+  BrandIcon.displayName = name;
+
+  return BrandIcon;
 }
 
 /**
