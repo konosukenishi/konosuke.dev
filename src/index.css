@@ -213,8 +213,5 @@
 
   html {
     @apply font-sans;
-    cursor:
-      url("/cursor.png") 16 16,
-      auto;
   }
 }
