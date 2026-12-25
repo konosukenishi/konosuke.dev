@@ -24,7 +24,7 @@ export default function Avatar({
       type="button"
       onClick={() => setRun((value) => value + 1)}
       className={cn(
-        "group relative block size-64 shrink-0 cursor-[inherit] rounded-full border-0 bg-transparent p-0",
+        "group relative block size-48 shrink-0 cursor-[inherit] rounded-full border-0 bg-transparent p-0",
         "focus-visible:outline-ring focus-visible:outline-2 focus-visible:outline-offset-8",
         className,
       )}

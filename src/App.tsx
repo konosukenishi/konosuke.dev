@@ -55,19 +55,22 @@ export default function App() {
             <span
               lang="en"
               aria-hidden="true"
-              className="font-cherry motion-safe:animate-name-greeting-exit absolute inset-0 flex items-center justify-center motion-reduce:hidden"
+              className="font-greeting motion-safe:animate-name-greeting-exit absolute inset-0 flex items-center justify-center motion-reduce:hidden"
             >
               <span className="motion-safe:animate-name-greeting-bounce inline-block">
                 Hi
               </span>
             </span>
-            <span lang="ja" className="motion-safe:animate-name-enter block">
+            <span
+              lang="ja"
+              className="motion-safe:animate-name-enter font-name-ja block"
+            >
               西 晃ノ輔
             </span>
           </span>
           <span
             lang="en"
-            className="text-muted-foreground font-baloo text-sm font-normal"
+            className="text-muted-foreground font-name-en text-sm font-normal"
           >
             Konosuke Nishi
           </span>
@@ -125,9 +128,6 @@ export default function App() {
             </ul>
           </TooltipProvider>
         </nav>
-        <p className="font-body text-muted-foreground text-center text-base leading-7">
-          技術による問題解決が好きです。かわいいものも好き。
-        </p>
       </div>
     </main>
   );
