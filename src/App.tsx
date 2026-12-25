@@ -1,48 +1,43 @@
 import Avatar from "@/components/Avatar.tsx";
+import Contact from "@/components/Contact.tsx";
 import {
   GitHubIcon,
   LinkedInIcon,
   TwitterIcon,
 } from "@/components/ui/brand-icons.tsx";
-import { Button } from "@/components/ui/button.tsx";
-import {
-  Tooltip,
-  TooltipContent,
-  TooltipProvider,
-  TooltipTrigger,
-} from "@/components/ui/tooltip.tsx";
-import { ExternalLinkIcon, type LucideIcon, MailIcon } from "lucide-react";
+import { MailIcon } from "lucide-react";
+import type { ComponentProps } from "react";
 
 const contacts = [
   {
     label: "LinkedIn",
-    color: "#a6a0e8",
-    href: "https://www.linkedin.com/in/konosukenishi",
     icon: LinkedInIcon,
+    href: "https://www.linkedin.com/in/konosukenishi",
+    target: "_blank",
+    rel: "noopener noreferrer",
+    className: "hover:text-[#0A66C2]",
   },
   {
     label: "GitHub",
-    color: "#72ad83",
-    href: "https://github.com/konosukenishi",
     icon: GitHubIcon,
+    href: "https://github.com/konosukenishi",
+    target: "_blank",
+    rel: "noopener noreferrer",
   },
   {
     label: "X (formerly Twitter)",
-    color: "#63b5d5",
-    href: "https://x.com/konosukenishi",
     icon: TwitterIcon,
+    href: "https://x.com/konosukenishi",
+    target: "_blank",
+    rel: "noopener noreferrer",
+    className: "hover:text-[#1DA1F2]",
   },
   {
     label: "Email",
-    href: "mailto:me@konosuke.dev",
     icon: MailIcon,
+    href: "mailto:me@konosuke.dev",
   },
-] satisfies {
-  label: string;
-  color?: `#${string}`;
-  href: string;
-  icon: LucideIcon;
-}[];
+] satisfies ComponentProps<typeof Contact>[];
 
 export default function App() {
   return (
@@ -76,57 +71,18 @@ export default function App() {
           </span>
         </h1>
 
-        <nav>
-          <TooltipProvider>
-            <ul className="flex flex-wrap justify-center gap-1">
-              {contacts.map(({ label, color, href, icon: Icon }, index) => (
-                <li
-                  key={href}
-                  className="motion-safe:animate-contact-enter"
-                  style={{ animationDelay: `${index * 70}ms` }}
-                >
-                  <Tooltip>
-                    <TooltipTrigger
-                      render={
-                        <Button
-                          variant="ghost"
-                          size="icon"
-                          nativeButton={false}
-                          render={
-                            <a
-                              href={href}
-                              target={
-                                href.startsWith("mailto:")
-                                  ? undefined
-                                  : "_blank"
-                              }
-                              rel="noopener noreferrer"
-                            />
-                          }
-                          aria-label={label}
-                          className="group/contact relative size-11 rounded-full motion-reduce:transition-none"
-                        />
-                      }
-                    >
-                      <Icon
-                        aria-hidden="true"
-                        className="size-6 transition-opacity duration-200 group-hover/contact:opacity-0 group-focus-visible/contact:opacity-0 motion-reduce:transition-none"
-                      />
-                      <ExternalLinkIcon
-                        aria-hidden="true"
-                        className="absolute size-4 opacity-0 transition-opacity duration-200 group-hover/contact:opacity-100 motion-reduce:transition-none"
-                        style={{
-                          color: color ?? "var(--muted-foreground)",
-                        }}
-                      />
-                    </TooltipTrigger>
-
-                    <TooltipContent>{label}</TooltipContent>
-                  </Tooltip>
-                </li>
-              ))}
-            </ul>
-          </TooltipProvider>
+        <nav aria-label="Contact">
+          <ul className="contacts dark:text-foreground flex gap-1 text-black">
+            {contacts.map((contact, index) => (
+              <li
+                key={contact.href}
+                className="motion-safe:animate-contact-enter"
+                style={{ animationDelay: `${index * 70}ms` }}
+              >
+                <Contact {...contact} />
+              </li>
+            ))}
+          </ul>
         </nav>
       </div>
     </main>

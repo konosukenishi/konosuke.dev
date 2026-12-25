@@ -7,17 +7,21 @@ function createBrandIcon({
   name: string;
   href: string;
 }): LucideIcon {
-  return createLucideIcon(name, [
-    [
-      "image",
-      {
-        href,
-        width: "24",
-        height: "24",
-        key: "image",
-      },
+  return createLucideIcon({
+    name,
+    node: [
+      [
+        "rect",
+        {
+          width: 24,
+          height: 24,
+          fill: "currentColor",
+          stroke: "none",
+          style: { mask: `url("${href}") center / contain no-repeat` },
+        },
+      ],
     ],
-  ]);
+  });
 }
 
 /**

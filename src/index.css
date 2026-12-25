@@ -8,6 +8,14 @@
 
 @custom-variant dark (&:is(.dark *));
 
+@custom-variant any-contact-hovered {
+  @media (hover: hover) {
+    .contacts:has(a:hover) & {
+      @slot;
+    }
+  }
+}
+
 @theme {
   --animate-avatar-burst: avatar-burst 320ms ease-out both;
   --animate-contact-enter: contact-enter 560ms cubic-bezier(0.22, 1, 0.36, 1)
