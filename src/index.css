@@ -2,6 +2,7 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 @import "@fontsource/noto-sans-jp/400.css";
+@import "@fontsource/line-seed-jp/400.css";
 @import "@fontsource/cherry-bomb-one/400.css";
 @import "@fontsource/zen-kurenaido/400.css";
 @import "@fontsource/baloo-2";
@@ -94,8 +95,9 @@
 }
 
 @theme inline {
-  --font-heading: var(--font-sans);
   --font-sans: "Noto Sans JP", sans-serif;
+  --font-heading: var(--font-sans);
+  --font-header: "Line Seed JP", sans-serif;
   --font-greeting: "Cherry Bomb One", sans-serif;
   --font-name-ja: "Zen Kurenaido", sans-serif;
   --font-name-en: "Baloo 2", sans-serif;
